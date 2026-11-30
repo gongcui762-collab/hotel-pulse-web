@@ -1,41 +1,302 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T12:10:17+08:00",
+  "generated_at": "2026-11-30T15:24:35+08:00",
   "snapshot_date": "2026-11-28",
   "window": {
     "start": "2026-12-30",
     "end": "2027-02-15"
   },
-  "signal_count_raw": 1,
-  "signal_count_filtered": 1,
+  "signal_count_raw": 25,
+  "signal_count_filtered": 8,
   "signals": [
     {
-      "type": "anomaly_sold_out",
-      "priority": "mid",
-      "confidence": "mid",
-      "city_code": "bali",
-      "city_name_zh": "巴厘岛",
-      "checkin_start": "2026-12-30",
-      "checkin_end": "2027-02-15",
-      "heat_current": 32.5,
+      "type": "consecutive_high",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "bangkok",
+      "city_name_zh": "曼谷",
+      "checkin_start": "2027-01-09",
+      "checkin_end": "2027-01-09",
+      "heat_current": 72.5,
       "heat_change_7d": null,
       "price_change_pct": null,
-      "sold_out_rate": 1.0,
+      "sold_out_rate": null,
+      "consecutive_days": 10,
+      "snapshot_dates": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "hotels_up_count": 0,
+      "hotels_total": 0,
+      "summary": "曼谷 连续 10 个 snapshot 窗口内平均热度 ≥ 65.0，当前 72.5",
+      "evidence": [
+        "连续 10 个采集日窗口内平均热度 ≥ 65，当前 72.5",
+        "持续日期：2026-11-16 → 2026-11-17 → 2026-11-18 → 2026-11-19 → 2026-11-20 → 2026-11-24 → 2026-11-25 → 2026-11-26 → 2026-11-27 → 2026-11-28"
+      ],
+      "background": [],
+      "causes": [],
+      "actions": [
+        "提前锁定房源，与酒店谈判包房协议",
+        "密切监控热度趋势，准备补贴预案"
+      ]
+    },
+    {
+      "type": "consecutive_high",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "chiangmai",
+      "city_name_zh": "清迈",
+      "checkin_start": "2027-01-02",
+      "checkin_end": "2027-01-02",
+      "heat_current": 70.9,
+      "heat_change_7d": null,
+      "price_change_pct": null,
+      "sold_out_rate": null,
+      "consecutive_days": 10,
+      "snapshot_dates": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "hotels_up_count": 0,
+      "hotels_total": 0,
+      "summary": "清迈 连续 10 个 snapshot 窗口内平均热度 ≥ 65.0，当前 70.9",
+      "evidence": [
+        "连续 10 个采集日窗口内平均热度 ≥ 65，当前 70.9",
+        "持续日期：2026-11-16 → 2026-11-17 → 2026-11-18 → 2026-11-19 → 2026-11-20 → 2026-11-24 → 2026-11-25 → 2026-11-26 → 2026-11-27 → 2026-11-28"
+      ],
+      "background": [],
+      "causes": [],
+      "actions": [
+        "提前锁定房源，与酒店谈判包房协议",
+        "密切监控热度趋势，准备补贴预案"
+      ]
+    },
+    {
+      "type": "consecutive_high",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "fukuoka",
+      "city_name_zh": "福冈",
+      "checkin_start": "2027-01-23",
+      "checkin_end": "2027-01-23",
+      "heat_current": 68.1,
+      "heat_change_7d": null,
+      "price_change_pct": null,
+      "sold_out_rate": null,
+      "consecutive_days": 10,
+      "snapshot_dates": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "hotels_up_count": 0,
+      "hotels_total": 0,
+      "summary": "福冈 连续 10 个 snapshot 窗口内平均热度 ≥ 65.0，当前 68.1",
+      "evidence": [
+        "连续 10 个采集日窗口内平均热度 ≥ 65，当前 68.1",
+        "持续日期：2026-11-16 → 2026-11-17 → 2026-11-18 → 2026-11-19 → 2026-11-20 → 2026-11-24 → 2026-11-25 → 2026-11-26 → 2026-11-27 → 2026-11-28"
+      ],
+      "background": [],
+      "causes": [],
+      "actions": [
+        "提前锁定房源，与酒店谈判包房协议",
+        "密切监控热度趋势，准备补贴预案"
+      ]
+    },
+    {
+      "type": "consecutive_high",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "hanoi",
+      "city_name_zh": "河内",
+      "checkin_start": "2027-01-09",
+      "checkin_end": "2027-01-09",
+      "heat_current": 67.5,
+      "heat_change_7d": null,
+      "price_change_pct": null,
+      "sold_out_rate": null,
+      "consecutive_days": 5,
+      "snapshot_dates": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "hotels_up_count": 0,
+      "hotels_total": 0,
+      "summary": "河内 连续 5 个 snapshot 窗口内平均热度 ≥ 65.0，当前 67.5",
+      "evidence": [
+        "连续 5 个采集日窗口内平均热度 ≥ 65，当前 67.5",
+        "持续日期：2026-11-24 → 2026-11-25 → 2026-11-26 → 2026-11-27 → 2026-11-28"
+      ],
+      "background": [],
+      "causes": [],
+      "actions": [
+        "提前锁定房源，与酒店谈判包房协议",
+        "密切监控热度趋势，准备补贴预案"
+      ]
+    },
+    {
+      "type": "consecutive_high",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "hochiminh",
+      "city_name_zh": "胡志明",
+      "checkin_start": "2027-01-09",
+      "checkin_end": "2027-01-09",
+      "heat_current": 68.1,
+      "heat_change_7d": null,
+      "price_change_pct": null,
+      "sold_out_rate": null,
+      "consecutive_days": 10,
+      "snapshot_dates": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "hotels_up_count": 0,
+      "hotels_total": 0,
+      "summary": "胡志明 连续 10 个 snapshot 窗口内平均热度 ≥ 65.0，当前 68.1",
+      "evidence": [
+        "连续 10 个采集日窗口内平均热度 ≥ 65，当前 68.1",
+        "持续日期：2026-11-16 → 2026-11-17 → 2026-11-18 → 2026-11-19 → 2026-11-20 → 2026-11-24 → 2026-11-25 → 2026-11-26 → 2026-11-27 → 2026-11-28"
+      ],
+      "background": [],
+      "causes": [],
+      "actions": [
+        "提前锁定房源，与酒店谈判包房协议",
+        "密切监控热度趋势，准备补贴预案"
+      ]
+    },
+    {
+      "type": "consecutive_high",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "hongkong",
+      "city_name_zh": "香港",
+      "checkin_start": "2027-01-16",
+      "checkin_end": "2027-01-16",
+      "heat_current": 68.7,
+      "heat_change_7d": null,
+      "price_change_pct": null,
+      "sold_out_rate": null,
+      "consecutive_days": 10,
+      "snapshot_dates": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "hotels_up_count": 0,
+      "hotels_total": 0,
+      "summary": "香港 连续 10 个 snapshot 窗口内平均热度 ≥ 65.0，当前 68.7",
+      "evidence": [
+        "连续 10 个采集日窗口内平均热度 ≥ 65，当前 68.7",
+        "持续日期：2026-11-16 → 2026-11-17 → 2026-11-18 → 2026-11-19 → 2026-11-20 → 2026-11-24 → 2026-11-25 → 2026-11-26 → 2026-11-27 → 2026-11-28"
+      ],
+      "background": [],
+      "causes": [],
+      "actions": [
+        "提前锁定房源，与酒店谈判包房协议",
+        "密切监控热度趋势，准备补贴预案"
+      ]
+    },
+    {
+      "type": "surge",
+      "priority": "high",
+      "confidence": "mid",
+      "city_code": "jakarta",
+      "city_name_zh": "雅加达",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 77.3,
+      "heat_change_7d": null,
+      "price_change_pct": 0.298,
+      "sold_out_rate": null,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 2,
+      "hotels_total": 6,
+      "summary": "雅加达 7 天涨幅 +29.8%，2/6 家涨价",
+      "evidence": [
+        "7 天内平均涨幅 +29.8%，2/6 家酒店涨价",
+        "最大涨幅 223.7%"
+      ],
+      "background": [],
+      "causes": [
+        "暂无已知事件关联，建议关注是否有未收录的展会/赛事/演唱会"
+      ],
+      "actions": [
+        "紧急关注：涨幅超 20%，建议立即启动招商谈判锁价"
+      ]
+    },
+    {
+      "type": "anomaly_sold_out",
+      "priority": "high",
+      "confidence": "mid",
+      "city_code": "jeju",
+      "city_name_zh": "济州",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 66.9,
+      "heat_change_7d": null,
+      "price_change_pct": null,
+      "sold_out_rate": 0.525,
       "consecutive_days": 0,
       "snapshot_dates": [],
       "hotels_up_count": 0,
       "hotels_total": 0,
-      "summary": "巴厘岛 售罄率 100% 异常偏高",
+      "summary": "济州 售罄率 52% 异常偏高",
       "evidence": [
-        "售罄率 100%，远高于历史均值"
+        "售罄率 52%，远高于历史均值"
       ],
-      "background": [],
+      "background": [
+        "📋 中国客大规模转向韩国（2025-01-01~2026-12-31）— 中日关系趋紧 → 中国客转韩，2025 全年中国客同比 +19.6%，全面超疫前"
+      ],
       "causes": [
-        "售罄率异常偏高，可能存在尚未收录的需求爆发事件"
+        "中国客大规模转向韩国可能推升后续需求"
       ],
       "actions": [
         "紧急补充替代房源，扩大可售库存",
-        "联系酒店确认是否有取消释放房间的可能"
+        "联系酒店确认是否有取消释放房间的可能",
+        "事件驱动型涨价，建议在事件前完成采购"
       ]
     }
   ]
