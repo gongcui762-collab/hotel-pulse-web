@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T11:30:20+08:00",
+  "generated_at": "2026-12-01T17:38:42+08:00",
   "snapshots": [
     {
       "date": "2026-12-01",
-      "cities": 13,
-      "hotels": 123,
+      "cities": 25,
+      "hotels": 239,
       "checkins": 17,
       "kpi": {
         "snapshot_date": "2026-12-01",
-        "cities_covered": 13,
-        "hotels_covered": 123,
+        "cities_covered": 25,
+        "hotels_covered": 239,
         "max_heat": {
-          "city": "kualalumpur",
-          "ci": "2027-01-23",
-          "heat": 82.4
+          "city": "phuket",
+          "ci": "2027-01-09",
+          "heat": 90.0
         },
-        "outlier_count": 0,
-        "sold_out_count": 142
+        "outlier_count": 594,
+        "sold_out_count": 567
       }
     },
     {
