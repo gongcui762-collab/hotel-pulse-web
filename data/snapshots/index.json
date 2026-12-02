@@ -1,7 +1,25 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T17:38:42+08:00",
+  "generated_at": "2026-12-02T11:30:21+08:00",
   "snapshots": [
+    {
+      "date": "2026-12-02",
+      "cities": 11,
+      "hotels": 101,
+      "checkins": 19,
+      "kpi": {
+        "snapshot_date": "2026-12-02",
+        "cities_covered": 11,
+        "hotels_covered": 101,
+        "max_heat": {
+          "city": "jeju",
+          "ci": "2026-12-25",
+          "heat": 82.5
+        },
+        "outlier_count": 0,
+        "sold_out_count": 115
+      }
+    },
     {
       "date": "2026-12-01",
       "cities": 25,
