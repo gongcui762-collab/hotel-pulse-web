@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T11:30:25+08:00",
+  "generated_at": "2026-12-04T13:54:36+08:00",
   "snapshots": [
     {
       "date": "2026-12-04",
-      "cities": 15,
-      "hotels": 145,
+      "cities": 25,
+      "hotels": 245,
       "checkins": 18,
       "kpi": {
         "snapshot_date": "2026-12-04",
-        "cities_covered": 15,
-        "hotels_covered": 145,
+        "cities_covered": 25,
+        "hotels_covered": 245,
         "max_heat": {
-          "city": "bangkok",
-          "ci": "2026-12-04",
-          "heat": 75.8
+          "city": "phuket",
+          "ci": "2027-01-02",
+          "heat": 90.0
         },
-        "outlier_count": 0,
-        "sold_out_count": 164
+        "outlier_count": 722,
+        "sold_out_count": 614
       }
     },
     {
