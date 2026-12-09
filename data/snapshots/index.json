@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T11:30:21+08:00",
+  "generated_at": "2026-12-09T14:52:56+08:00",
   "snapshots": [
     {
       "date": "2026-12-09",
-      "cities": 10,
-      "hotels": 90,
+      "cities": 25,
+      "hotels": 245,
       "checkins": 19,
       "kpi": {
         "snapshot_date": "2026-12-09",
-        "cities_covered": 10,
-        "hotels_covered": 90,
+        "cities_covered": 25,
+        "hotels_covered": 245,
         "max_heat": {
-          "city": "bali",
-          "ci": "2026-12-09",
-          "heat": 75.7
+          "city": "phuket",
+          "ci": "2026-12-25",
+          "heat": 87.5
         },
-        "outlier_count": 0,
-        "sold_out_count": 107
+        "outlier_count": 748,
+        "sold_out_count": 652
       }
     },
     {
