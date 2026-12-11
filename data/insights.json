@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T14:10:57+08:00",
-  "snapshot_date": "2026-12-10",
+  "generated_at": "2026-12-11T11:30:08+08:00",
+  "snapshot_date": "2026-12-11",
   "window": {
     "start": "2026-12-30",
     "end": "2027-02-15"
   },
-  "signal_count_raw": 4,
+  "signal_count_raw": 6,
   "signal_count_filtered": 3,
   "signals": [
     {
@@ -15,25 +15,26 @@
       "confidence": "high",
       "city_code": "bangkok",
       "city_name_zh": "曼谷",
-      "checkin_start": "2027-01-30",
-      "checkin_end": "2027-01-30",
-      "heat_current": 76.7,
+      "checkin_start": "2027-01-01",
+      "checkin_end": "2027-01-01",
+      "heat_current": 72.6,
       "heat_change_7d": null,
       "price_change_pct": null,
       "sold_out_rate": null,
-      "consecutive_days": 4,
+      "consecutive_days": 5,
       "snapshot_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "hotels_up_count": 0,
       "hotels_total": 0,
-      "summary": "曼谷 连续 4 个 snapshot 窗口内平均热度 ≥ 65.0，当前 76.7",
+      "summary": "曼谷 连续 5 个 snapshot 窗口内平均热度 ≥ 65.0，当前 72.6",
       "evidence": [
-        "连续 4 个采集日窗口内平均热度 ≥ 65，当前 76.7",
-        "持续日期：2026-12-07 → 2026-12-08 → 2026-12-09 → 2026-12-10"
+        "连续 5 个采集日窗口内平均热度 ≥ 65，当前 72.6",
+        "持续日期：2026-12-07 → 2026-12-08 → 2026-12-09 → 2026-12-10 → 2026-12-11"
       ],
       "background": [],
       "causes": [],
@@ -44,52 +45,23 @@
     },
     {
       "type": "anomaly_sold_out",
-      "priority": "mid",
+      "priority": "high",
       "confidence": "mid",
-      "city_code": "bali",
-      "city_name_zh": "巴厘岛",
+      "city_code": "jeju",
+      "city_name_zh": "济州",
       "checkin_start": "2026-12-30",
       "checkin_end": "2027-02-15",
-      "heat_current": 32.5,
+      "heat_current": 40.9,
       "heat_change_7d": null,
       "price_change_pct": null,
-      "sold_out_rate": 1.0,
+      "sold_out_rate": 0.362,
       "consecutive_days": 0,
       "snapshot_dates": [],
       "hotels_up_count": 0,
       "hotels_total": 0,
-      "summary": "巴厘岛 售罄率 100% 异常偏高",
+      "summary": "济州 售罄率 36% 异常偏高",
       "evidence": [
-        "售罄率 100%，远高于历史均值"
-      ],
-      "background": [],
-      "causes": [
-        "售罄率异常偏高，可能存在尚未收录的需求爆发事件"
-      ],
-      "actions": [
-        "紧急补充替代房源，扩大可售库存",
-        "联系酒店确认是否有取消释放房间的可能"
-      ]
-    },
-    {
-      "type": "anomaly_sold_out",
-      "priority": "mid",
-      "confidence": "mid",
-      "city_code": "busan",
-      "city_name_zh": "釜山",
-      "checkin_start": "2026-12-30",
-      "checkin_end": "2027-02-15",
-      "heat_current": 32.5,
-      "heat_change_7d": null,
-      "price_change_pct": null,
-      "sold_out_rate": 1.0,
-      "consecutive_days": 0,
-      "snapshot_dates": [],
-      "hotels_up_count": 0,
-      "hotels_total": 0,
-      "summary": "釜山 售罄率 100% 异常偏高",
-      "evidence": [
-        "售罄率 100%，远高于历史均值"
+        "售罄率 36%，远高于历史均值"
       ],
       "background": [
         "📋 中国客大规模转向韩国（2025-01-01~2026-12-31）— 中日关系趋紧 → 中国客转韩，2025 全年中国客同比 +19.6%，全面超疫前"
@@ -100,6 +72,38 @@
       "actions": [
         "紧急补充替代房源，扩大可售库存",
         "联系酒店确认是否有取消释放房间的可能",
+        "事件驱动型涨价，建议在事件前完成采购"
+      ]
+    },
+    {
+      "type": "surge",
+      "priority": "mid",
+      "confidence": "high",
+      "city_code": "chiangmai",
+      "city_name_zh": "清迈",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 67.5,
+      "heat_change_7d": null,
+      "price_change_pct": 0.145,
+      "sold_out_rate": null,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 27,
+      "hotels_total": 50,
+      "summary": "清迈 7 天涨幅 +14.5%，27/50 家涨价",
+      "evidence": [
+        "7 天内平均涨幅 +14.5%，27/50 家酒店涨价",
+        "最大涨幅 479.9%"
+      ],
+      "background": [
+        "📋 中泰互免签证（2024-03-01~2026-12-31）— 2024.3 起中泰永久互免签证，持续刺激泰国出行需求"
+      ],
+      "causes": [
+        "中泰互免签证带动需求上升"
+      ],
+      "actions": [
+        "启动价格预警，与供应商沟通锁价可能性",
         "事件驱动型涨价，建议在事件前完成采购"
       ]
     }
