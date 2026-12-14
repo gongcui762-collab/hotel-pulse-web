@@ -1,7 +1,25 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T02:03:04+08:00",
+  "generated_at": "2026-12-14T11:30:21+08:00",
   "snapshots": [
+    {
+      "date": "2026-12-14",
+      "cities": 12,
+      "hotels": 115,
+      "checkins": 17,
+      "kpi": {
+        "snapshot_date": "2026-12-14",
+        "cities_covered": 12,
+        "hotels_covered": 115,
+        "max_heat": {
+          "city": "kotakinabalu",
+          "ci": "2026-12-28",
+          "heat": 81.4
+        },
+        "outlier_count": 0,
+        "sold_out_count": 105
+      }
+    },
     {
       "date": "2026-12-12",
       "cities": 25,
