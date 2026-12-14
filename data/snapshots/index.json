@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T11:30:21+08:00",
+  "generated_at": "2026-12-14T14:32:53+08:00",
   "snapshots": [
     {
       "date": "2026-12-14",
-      "cities": 12,
-      "hotels": 115,
+      "cities": 25,
+      "hotels": 245,
       "checkins": 17,
       "kpi": {
         "snapshot_date": "2026-12-14",
-        "cities_covered": 12,
-        "hotels_covered": 115,
+        "cities_covered": 25,
+        "hotels_covered": 245,
         "max_heat": {
-          "city": "kotakinabalu",
-          "ci": "2026-12-28",
-          "heat": 81.4
+          "city": "phuket",
+          "ci": "2026-12-25",
+          "heat": 87.5
         },
-        "outlier_count": 0,
-        "sold_out_count": 105
+        "outlier_count": 654,
+        "sold_out_count": 623
       }
     },
     {
