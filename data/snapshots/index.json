@@ -1,7 +1,25 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T14:38:22+08:00",
+  "generated_at": "2026-12-16T11:30:19+08:00",
   "snapshots": [
+    {
+      "date": "2026-12-16",
+      "cities": 10,
+      "hotels": 99,
+      "checkins": 19,
+      "kpi": {
+        "snapshot_date": "2026-12-16",
+        "cities_covered": 10,
+        "hotels_covered": 99,
+        "max_heat": {
+          "city": "bangkok",
+          "ci": "2026-12-30",
+          "heat": 75.0
+        },
+        "outlier_count": 0,
+        "sold_out_count": 123
+      }
+    },
     {
       "date": "2026-12-15",
       "cities": 25,
