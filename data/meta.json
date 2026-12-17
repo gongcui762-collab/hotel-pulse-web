@@ -1,7 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T15:39:12+08:00",
+  "generated_at": "2026-12-18T07:01:12+08:00",
   "snapshot_dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-15",
@@ -160,8 +161,8 @@
     "2026-05-22",
     "2026-05-19"
   ],
-  "latest_snapshot": "2026-12-17",
-  "latest_complete_snapshot": "2026-12-17",
+  "latest_snapshot": "2026-12-18",
+  "latest_complete_snapshot": "2026-12-18",
   "cities": [
     {
       "code": "osaka",
