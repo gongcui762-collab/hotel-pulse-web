@@ -1,7 +1,25 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T14:42:08+08:00",
+  "generated_at": "2026-12-17T11:34:41+08:00",
   "snapshots": [
+    {
+      "date": "2026-12-17",
+      "cities": 11,
+      "hotels": 109,
+      "checkins": 18,
+      "kpi": {
+        "snapshot_date": "2026-12-17",
+        "cities_covered": 11,
+        "hotels_covered": 109,
+        "max_heat": {
+          "city": "bali",
+          "ci": "2027-01-01",
+          "heat": 75.0
+        },
+        "outlier_count": 0,
+        "sold_out_count": 115
+      }
+    },
     {
       "date": "2026-12-16",
       "cities": 25,
