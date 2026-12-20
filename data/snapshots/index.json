@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T12:09:44+08:00",
+  "generated_at": "2026-12-20T12:12:05+08:00",
   "snapshots": [
     {
       "date": "2026-12-19",
       "cities": 1,
-      "hotels": 2,
+      "hotels": 6,
       "checkins": 17,
       "kpi": {
         "snapshot_date": "2026-12-19",
         "cities_covered": 1,
-        "hotels_covered": 2,
+        "hotels_covered": 6,
         "max_heat": {
           "city": "bali",
           "ci": "2026-12-19",
           "heat": 90.0
         },
         "outlier_count": 0,
-        "sold_out_count": 0
+        "sold_out_count": 2
       }
     },
     {
