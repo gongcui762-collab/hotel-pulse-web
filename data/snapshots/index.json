@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T11:30:22+08:00",
+  "generated_at": "2026-12-22T13:58:05+08:00",
   "snapshots": [
     {
       "date": "2026-12-22",
-      "cities": 14,
-      "hotels": 134,
+      "cities": 25,
+      "hotels": 245,
       "checkins": 17,
       "kpi": {
         "snapshot_date": "2026-12-22",
-        "cities_covered": 14,
-        "hotels_covered": 134,
+        "cities_covered": 25,
+        "hotels_covered": 245,
         "max_heat": {
-          "city": "kyoto",
-          "ci": "2027-02-20",
-          "heat": 82.2
+          "city": "phuket",
+          "ci": "2027-02-06",
+          "heat": 87.5
         },
-        "outlier_count": 0,
-        "sold_out_count": 135
+        "outlier_count": 682,
+        "sold_out_count": 572
       }
     },
     {
