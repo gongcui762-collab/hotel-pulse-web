@@ -1,39 +1,220 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T11:49:01+08:00",
-  "snapshot_date": "2026-12-26",
+  "generated_at": "2026-12-28T11:30:16+08:00",
+  "snapshot_date": "2026-12-28",
   "window": {
     "start": "2026-12-30",
     "end": "2027-02-15"
   },
-  "signal_count_raw": 2,
-  "signal_count_filtered": 1,
+  "signal_count_raw": 22,
+  "signal_count_filtered": 7,
   "signals": [
     {
       "type": "surge",
-      "priority": "mid",
-      "confidence": "mid",
-      "city_code": "bali",
-      "city_name_zh": "巴厘岛",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "hochiminh",
+      "city_name_zh": "胡志明",
       "checkin_start": "2026-12-30",
       "checkin_end": "2027-02-15",
-      "heat_current": 76.2,
+      "heat_current": 67.5,
       "heat_change_7d": null,
-      "price_change_pct": 0.138,
+      "price_change_pct": 0.242,
       "sold_out_rate": null,
       "consecutive_days": 0,
       "snapshot_dates": [],
-      "hotels_up_count": 2,
-      "hotels_total": 5,
-      "summary": "巴厘岛 7 天涨幅 +13.8%，2/5 家涨价",
+      "hotels_up_count": 62,
+      "hotels_total": 110,
+      "summary": "胡志明 7 天涨幅 +24.2%，62/110 家涨价",
       "evidence": [
-        "7 天内平均涨幅 +13.8%，2/5 家酒店涨价",
-        "最大涨幅 35.0%"
+        "7 天内平均涨幅 +24.2%，62/110 家酒店涨价",
+        "最大涨幅 1291.5%"
+      ],
+      "background": [],
+      "causes": [
+        "暂无已知事件关联，建议关注是否有未收录的展会/赛事/演唱会"
+      ],
+      "actions": [
+        "紧急关注：涨幅超 20%，建议立即启动招商谈判锁价"
+      ]
+    },
+    {
+      "type": "surge",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "macao",
+      "city_name_zh": "澳门",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 54.4,
+      "heat_change_7d": null,
+      "price_change_pct": 0.249,
+      "sold_out_rate": null,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 41,
+      "hotels_total": 102,
+      "summary": "澳门 7 天涨幅 +24.9%，41/102 家涨价",
+      "evidence": [
+        "7 天内平均涨幅 +24.9%，41/102 家酒店涨价",
+        "最大涨幅 945.4%"
+      ],
+      "background": [],
+      "causes": [
+        "暂无已知事件关联，建议关注是否有未收录的展会/赛事/演唱会"
+      ],
+      "actions": [
+        "紧急关注：涨幅超 20%，建议立即启动招商谈判锁价"
+      ]
+    },
+    {
+      "type": "consecutive_high",
+      "priority": "mid",
+      "confidence": "high",
+      "city_code": "bali",
+      "city_name_zh": "巴厘岛",
+      "checkin_start": "2027-01-01",
+      "checkin_end": "2027-01-01",
+      "heat_current": 67.7,
+      "heat_change_7d": null,
+      "price_change_pct": null,
+      "sold_out_rate": null,
+      "consecutive_days": 3,
+      "snapshot_dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-28"
+      ],
+      "hotels_up_count": 0,
+      "hotels_total": 0,
+      "summary": "巴厘岛 连续 3 个 snapshot 窗口内平均热度 ≥ 65.0，当前 67.7",
+      "evidence": [
+        "连续 3 个采集日窗口内平均热度 ≥ 65，当前 67.7",
+        "持续日期：2026-12-25 → 2026-12-26 → 2026-12-28"
+      ],
+      "background": [],
+      "causes": [],
+      "actions": [
+        "提前锁定房源，与酒店谈判包房协议",
+        "密切监控热度趋势，准备补贴预案"
+      ]
+    },
+    {
+      "type": "surge",
+      "priority": "mid",
+      "confidence": "high",
+      "city_code": "chiangmai",
+      "city_name_zh": "清迈",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 67.7,
+      "heat_change_7d": null,
+      "price_change_pct": 0.157,
+      "sold_out_rate": null,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 57,
+      "hotels_total": 98,
+      "summary": "清迈 7 天涨幅 +15.7%，57/98 家涨价",
+      "evidence": [
+        "7 天内平均涨幅 +15.7%，57/98 家酒店涨价",
+        "最大涨幅 568.7%"
+      ],
+      "background": [
+        "📋 中泰互免签证（2024-03-01~2026-12-31）— 2024.3 起中泰永久互免签证，持续刺激泰国出行需求"
+      ],
+      "causes": [
+        "中泰互免签证带动需求上升"
+      ],
+      "actions": [
+        "启动价格预警，与供应商沟通锁价可能性",
+        "事件驱动型涨价，建议在事件前完成采购"
+      ]
+    },
+    {
+      "type": "surge",
+      "priority": "mid",
+      "confidence": "high",
+      "city_code": "dubai",
+      "city_name_zh": "迪拜",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 10.5,
+      "heat_change_7d": null,
+      "price_change_pct": 0.118,
+      "sold_out_rate": null,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 36,
+      "hotels_total": 83,
+      "summary": "迪拜 7 天涨幅 +11.8%，36/83 家涨价",
+      "evidence": [
+        "7 天内平均涨幅 +11.8%，36/83 家酒店涨价",
+        "最大涨幅 209.2%"
       ],
       "background": [],
       "causes": [],
       "actions": [
         "启动价格预警，与供应商沟通锁价可能性"
+      ]
+    },
+    {
+      "type": "surge",
+      "priority": "mid",
+      "confidence": "high",
+      "city_code": "newyork",
+      "city_name_zh": "纽约",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 16.4,
+      "heat_change_7d": null,
+      "price_change_pct": 0.106,
+      "sold_out_rate": null,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 36,
+      "hotels_total": 64,
+      "summary": "纽约 7 天涨幅 +10.6%，36/64 家涨价",
+      "evidence": [
+        "7 天内平均涨幅 +10.6%，36/64 家酒店涨价",
+        "最大涨幅 243.9%"
+      ],
+      "background": [],
+      "causes": [],
+      "actions": [
+        "启动价格预警，与供应商沟通锁价可能性"
+      ]
+    },
+    {
+      "type": "surge",
+      "priority": "mid",
+      "confidence": "high",
+      "city_code": "phuket",
+      "city_name_zh": "普吉",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 67.8,
+      "heat_change_7d": null,
+      "price_change_pct": 0.109,
+      "sold_out_rate": null,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 61,
+      "hotels_total": 100,
+      "summary": "普吉 7 天涨幅 +10.9%，61/100 家涨价",
+      "evidence": [
+        "7 天内平均涨幅 +10.9%，61/100 家酒店涨价",
+        "最大涨幅 133.9%"
+      ],
+      "background": [
+        "📋 中泰互免签证（2024-03-01~2026-12-31）— 2024.3 起中泰永久互免签证，持续刺激泰国出行需求"
+      ],
+      "causes": [
+        "中泰互免签证带动需求上升"
+      ],
+      "actions": [
+        "启动价格预警，与供应商沟通锁价可能性",
+        "事件驱动型涨价，建议在事件前完成采购"
       ]
     }
   ]

@@ -1,23 +1,41 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T12:01:09+08:00",
+  "generated_at": "2026-12-28T11:30:24+08:00",
   "snapshots": [
+    {
+      "date": "2026-12-28",
+      "cities": 25,
+      "hotels": 245,
+      "checkins": 17,
+      "kpi": {
+        "snapshot_date": "2026-12-28",
+        "cities_covered": 25,
+        "hotels_covered": 245,
+        "max_heat": {
+          "city": "bangkok",
+          "ci": "2026-12-28",
+          "heat": 75.0
+        },
+        "outlier_count": 0,
+        "sold_out_count": 320
+      }
+    },
     {
       "date": "2026-12-26",
       "cities": 1,
-      "hotels": 2,
+      "hotels": 26,
       "checkins": 17,
       "kpi": {
         "snapshot_date": "2026-12-26",
         "cities_covered": 1,
-        "hotels_covered": 2,
+        "hotels_covered": 26,
         "max_heat": {
           "city": "bali",
           "ci": "2027-01-22",
           "heat": 90.0
         },
         "outlier_count": 0,
-        "sold_out_count": 0
+        "sold_out_count": 38
       }
     },
     {
