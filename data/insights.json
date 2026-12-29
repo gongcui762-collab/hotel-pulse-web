@@ -1,14 +1,46 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T12:43:29+08:00",
-  "snapshot_date": "2026-12-28",
+  "generated_at": "2026-12-29T10:56:26+08:00",
+  "snapshot_date": "2026-12-29",
   "window": {
     "start": "2026-12-30",
     "end": "2027-02-15"
   },
-  "signal_count_raw": 22,
-  "signal_count_filtered": 6,
+  "signal_count_raw": 19,
+  "signal_count_filtered": 5,
   "signals": [
+    {
+      "type": "surge",
+      "priority": "high",
+      "confidence": "high",
+      "city_code": "bangkok",
+      "city_name_zh": "曼谷",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 70.0,
+      "heat_change_7d": null,
+      "price_change_pct": 0.198,
+      "sold_out_rate": null,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 59,
+      "hotels_total": 96,
+      "summary": "曼谷 7 天涨幅 +19.8%，59/96 家涨价",
+      "evidence": [
+        "7 天内平均涨幅 +19.8%，59/96 家酒店涨价",
+        "最大涨幅 418.3%"
+      ],
+      "background": [
+        "📋 中泰互免签证（2024-03-01~2026-12-31）— 2024.3 起中泰永久互免签证，持续刺激泰国出行需求"
+      ],
+      "causes": [
+        "中泰互免签证带动需求上升"
+      ],
+      "actions": [
+        "启动价格预警，与供应商沟通锁价可能性",
+        "事件驱动型涨价，建议在事件前完成采购"
+      ]
+    },
     {
       "type": "anomaly_sold_out",
       "priority": "high",
@@ -17,17 +49,17 @@
       "city_name_zh": "普吉",
       "checkin_start": "2026-12-30",
       "checkin_end": "2027-02-15",
-      "heat_current": 79.7,
+      "heat_current": 78.3,
       "heat_change_7d": null,
       "price_change_pct": null,
-      "sold_out_rate": 0.487,
+      "sold_out_rate": 0.43,
       "consecutive_days": 0,
       "snapshot_dates": [],
       "hotels_up_count": 0,
       "hotels_total": 0,
-      "summary": "普吉 售罄率 49% 异常偏高",
+      "summary": "普吉 售罄率 43% 异常偏高",
       "evidence": [
-        "售罄率 49%，远高于历史均值"
+        "售罄率 43%，远高于历史均值"
       ],
       "background": [
         "📋 中泰互免签证（2024-03-01~2026-12-31）— 2024.3 起中泰永久互免签证，持续刺激泰国出行需求"
@@ -45,54 +77,22 @@
       "type": "surge",
       "priority": "mid",
       "confidence": "high",
-      "city_code": "chiangmai",
-      "city_name_zh": "清迈",
-      "checkin_start": "2026-12-30",
-      "checkin_end": "2027-02-15",
-      "heat_current": 73.3,
-      "heat_change_7d": null,
-      "price_change_pct": 0.155,
-      "sold_out_rate": null,
-      "consecutive_days": 0,
-      "snapshot_dates": [],
-      "hotels_up_count": 58,
-      "hotels_total": 98,
-      "summary": "清迈 7 天涨幅 +15.5%，58/98 家涨价",
-      "evidence": [
-        "7 天内平均涨幅 +15.5%，58/98 家酒店涨价",
-        "最大涨幅 568.7%"
-      ],
-      "background": [
-        "📋 中泰互免签证（2024-03-01~2026-12-31）— 2024.3 起中泰永久互免签证，持续刺激泰国出行需求"
-      ],
-      "causes": [
-        "中泰互免签证带动需求上升"
-      ],
-      "actions": [
-        "启动价格预警，与供应商沟通锁价可能性",
-        "事件驱动型涨价，建议在事件前完成采购"
-      ]
-    },
-    {
-      "type": "surge",
-      "priority": "mid",
-      "confidence": "high",
       "city_code": "dubai",
       "city_name_zh": "迪拜",
       "checkin_start": "2026-12-30",
       "checkin_end": "2027-02-15",
-      "heat_current": 12.8,
+      "heat_current": 15.3,
       "heat_change_7d": null,
-      "price_change_pct": 0.118,
+      "price_change_pct": 0.102,
       "sold_out_rate": null,
       "consecutive_days": 0,
       "snapshot_dates": [],
-      "hotels_up_count": 36,
+      "hotels_up_count": 35,
       "hotels_total": 83,
-      "summary": "迪拜 7 天涨幅 +11.8%，36/83 家涨价",
+      "summary": "迪拜 7 天涨幅 +10.2%，35/83 家涨价",
       "evidence": [
-        "7 天内平均涨幅 +11.8%，36/83 家酒店涨价",
-        "最大涨幅 209.2%"
+        "7 天内平均涨幅 +10.2%，35/83 家酒店涨价",
+        "最大涨幅 92.2%"
       ],
       "background": [],
       "causes": [],
@@ -110,79 +110,50 @@
       "checkin_end": "2027-02-15",
       "heat_current": 68.8,
       "heat_change_7d": null,
-      "price_change_pct": 0.165,
+      "price_change_pct": 0.117,
       "sold_out_rate": null,
       "consecutive_days": 0,
       "snapshot_dates": [],
-      "hotels_up_count": 61,
-      "hotels_total": 110,
-      "summary": "胡志明 7 天涨幅 +16.5%，61/110 家涨价",
+      "hotels_up_count": 67,
+      "hotels_total": 120,
+      "summary": "胡志明 7 天涨幅 +11.7%，67/120 家涨价",
       "evidence": [
-        "7 天内平均涨幅 +16.5%，61/110 家酒店涨价",
-        "最大涨幅 1291.5%"
-      ],
-      "background": [],
-      "causes": [
-        "暂无已知事件关联，建议关注是否有未收录的展会/赛事/演唱会"
-      ],
-      "actions": [
-        "启动价格预警，与供应商沟通锁价可能性"
-      ]
-    },
-    {
-      "type": "surge",
-      "priority": "mid",
-      "confidence": "high",
-      "city_code": "macao",
-      "city_name_zh": "澳门",
-      "checkin_start": "2026-12-30",
-      "checkin_end": "2027-02-15",
-      "heat_current": 55.4,
-      "heat_change_7d": null,
-      "price_change_pct": 0.164,
-      "sold_out_rate": null,
-      "consecutive_days": 0,
-      "snapshot_dates": [],
-      "hotels_up_count": 41,
-      "hotels_total": 102,
-      "summary": "澳门 7 天涨幅 +16.4%，41/102 家涨价",
-      "evidence": [
-        "7 天内平均涨幅 +16.4%，41/102 家酒店涨价",
-        "最大涨幅 493.3%"
-      ],
-      "background": [],
-      "causes": [
-        "暂无已知事件关联，建议关注是否有未收录的展会/赛事/演唱会"
-      ],
-      "actions": [
-        "启动价格预警，与供应商沟通锁价可能性"
-      ]
-    },
-    {
-      "type": "surge",
-      "priority": "mid",
-      "confidence": "high",
-      "city_code": "newyork",
-      "city_name_zh": "纽约",
-      "checkin_start": "2026-12-30",
-      "checkin_end": "2027-02-15",
-      "heat_current": 16.4,
-      "heat_change_7d": null,
-      "price_change_pct": 0.106,
-      "sold_out_rate": null,
-      "consecutive_days": 0,
-      "snapshot_dates": [],
-      "hotels_up_count": 36,
-      "hotels_total": 64,
-      "summary": "纽约 7 天涨幅 +10.6%，36/64 家涨价",
-      "evidence": [
-        "7 天内平均涨幅 +10.6%，36/64 家酒店涨价",
-        "最大涨幅 243.9%"
+        "7 天内平均涨幅 +11.7%，67/120 家酒店涨价",
+        "最大涨幅 775.4%"
       ],
       "background": [],
       "causes": [],
       "actions": [
         "启动价格预警，与供应商沟通锁价可能性"
+      ]
+    },
+    {
+      "type": "anomaly_sold_out",
+      "priority": "mid",
+      "confidence": "mid",
+      "city_code": "newyork",
+      "city_name_zh": "纽约",
+      "checkin_start": "2026-12-30",
+      "checkin_end": "2027-02-15",
+      "heat_current": 15.7,
+      "heat_change_7d": null,
+      "price_change_pct": null,
+      "sold_out_rate": 0.327,
+      "consecutive_days": 0,
+      "snapshot_dates": [],
+      "hotels_up_count": 0,
+      "hotels_total": 0,
+      "summary": "纽约 售罄率 33% 异常偏高",
+      "evidence": [
+        "售罄率 33%，远高于历史均值"
+      ],
+      "background": [],
+      "causes": [
+        "售罄率异常偏高，可能存在尚未收录的需求爆发事件"
+      ],
+      "actions": [
+        "紧急补充替代房源，扩大可售库存",
+        "联系酒店确认是否有取消释放房间的可能"
       ]
     }
   ]
