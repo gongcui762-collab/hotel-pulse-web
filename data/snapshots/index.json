@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T12:49:39+08:00",
+  "generated_at": "2026-12-30T13:01:35+08:00",
   "snapshots": [
     {
       "date": "2026-12-30",
@@ -12,12 +12,12 @@
         "cities_covered": 25,
         "hotels_covered": 245,
         "max_heat": {
-          "city": "bangkok",
+          "city": "phuket",
           "ci": "2026-12-30",
-          "heat": 86.8
+          "heat": 86.2
         },
-        "outlier_count": 634,
-        "sold_out_count": 595
+        "outlier_count": 620,
+        "sold_out_count": 606
       }
     },
     {
