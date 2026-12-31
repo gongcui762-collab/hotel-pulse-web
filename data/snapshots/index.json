@@ -1,7 +1,25 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T13:01:35+08:00",
+  "generated_at": "2026-12-31T11:30:24+08:00",
   "snapshots": [
+    {
+      "date": "2026-12-31",
+      "cities": 16,
+      "hotels": 152,
+      "checkins": 18,
+      "kpi": {
+        "snapshot_date": "2026-12-31",
+        "cities_covered": 16,
+        "hotels_covered": 152,
+        "max_heat": {
+          "city": "macao",
+          "ci": "2027-01-30",
+          "heat": 89.7
+        },
+        "outlier_count": 0,
+        "sold_out_count": 214
+      }
+    },
     {
       "date": "2026-12-30",
       "cities": 25,
